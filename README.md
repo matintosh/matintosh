@@ -5,8 +5,8 @@
 </h1>
 
 <p align="center">
-  Software engineer with a passion for great UX.<br/>
-  Currently hacking on open banking tools and iOS apps.
+  Software engineer with a passion for great UX<br/>
+  Currently hacking on open banking tools and iOS apps
 </p>
 
 <p align="center">
