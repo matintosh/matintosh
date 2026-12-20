@@ -5,7 +5,7 @@
 </h1>
 
 <p align="center">
-  Full-stack developer with a passion for great UX — from web to mobile.<br/>
+  Full-stack developer with a passion for great UX.<br/>
   Currently hacking on open banking tools and iOS apps.
 </p>
 
